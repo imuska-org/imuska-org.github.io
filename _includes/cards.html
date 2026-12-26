@@ -1,8 +1,0 @@
-<div class="cards">
-{% assign n = include.limit | default: 1000 %}{% for p in include.posts limit: n %}<article>
-{% if p.image %}<a href="{{ p.url }}"><img src="{{ p.image }}" alt="" loading="lazy"></a>{% endif %}
-<small>{{ p.categories | join: ", " }}</small>
-<h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
-<p>{{ p.excerpt | strip_html | truncatewords: 25 }}</p>
-</article>
-{% endfor %}</div>

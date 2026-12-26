@@ -1,5 +1,0 @@
----
-layout: default
----
-<div class="banner"><h1>{{ page.title }}</h1></div>
-<main class="wide">{% if page.category %}{% assign list = site.categories[page.category] %}{% else %}{% assign list = site.posts %}{% endif %}{% include cards.html posts=list %}</main>

@@ -20,6 +20,9 @@ content:
       - { name: categories, label: Kategori, type: select, options: { multiple: true, values: [KEGIATAN, INFORMASI, IMUSKAWEB] } }
       - { name: image, label: Gambar utama, type: image }
       - { name: permalink, label: Alamat lama (jangan diubah), type: string, hidden: true }
+      - { name: layout, type: string, hidden: true }
+      - { name: shell, type: string, hidden: true }
+      - { name: summary, type: string, hidden: true }
       - { name: body, label: Isi, type: rich-text }
   - name: pages
     label: Halaman
@@ -31,18 +34,20 @@ content:
       - { name: title, label: Judul, type: string, required: true }
       - { name: permalink, label: Alamat, type: string }
       - { name: layout, type: string, hidden: true }
+      - { name: shell, type: string, hidden: true }
       - { name: category, type: string, hidden: true }
       - { name: image, type: image, hidden: true }
-      - { name: body, label: Isi, type: rich-text }
+      - { name: body, label: Isi, type: code }
   - name: home
     label: Beranda
     type: file
-    path: index.md
+    path: index.html
     fields:
       - { name: title, type: string }
       - { name: permalink, type: string, hidden: true }
       - { name: layout, type: string, hidden: true }
-      - { name: body, label: Isi, type: rich-text }
+      - { name: shell, type: string, hidden: true }
+      - { name: body, label: Isi, type: code }
   - name: menu
     label: Menu
     type: file

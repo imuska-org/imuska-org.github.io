@@ -10,7 +10,5 @@ feed:
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
-  - scope: { path: "" }
-    values: { layout: page }
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
 theme: null

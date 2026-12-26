@@ -1,0 +1,16 @@
+title: IMUSKA
+description: Indonesian Muslim Students Society in Korea. Bersama Membangun Karya dan Kolaborasi
+url: https://imuska.org
+lang: id
+permalink: /:title/
+timezone: Asia/Seoul
+plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
+feed:
+  path: feed.xml
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+theme: null

@@ -1,0 +1,37 @@
+- title: Home
+  url: /
+- title: About Us
+  url: /about-us/
+  children:
+  - title: Sambutan Ketua IMUSKA
+    url: /about-imuska/
+  - title: AD/ART
+    url: /ad-art/
+  - title: Kepengurusan IMUSKA (All Period)
+    url: /susunan-kepengurusan-2/
+    children:
+    - title: Pengurus IMUSKA 2022-2023
+      url: /susunan-kepengurusan-2022-2023/
+    - title: Pengurus IMUSKA 2023-2024
+      url: /pengurus-imuska-2023-2024/
+    - title: Pengurus IMUSKA 2024/2025
+      url: /pengurus-imuska-2024-2025/
+    - title: Pengurus IMUSKA 2025/2026
+      url: /susunan-kepengurusan-2/pengurus-imuska-2025-2026/
+  - title: Buku Saku IMUSKA
+    url: /buku-saku-imuska/
+  - title: IMUSKA Mengaji
+    url: /imuska-mengaji/
+  - title: Kalender Kegiatan IMUSKA
+    url: /agenda-terdahulu/
+- title: Blog IMUSKA
+  url: /blog/
+- title: Galeri
+  url: /galeri-kegiatan-imuska/
+- title: Contact Us
+  url: /kontak-kami/
+  children:
+  - title: Medsos IMUSKA
+    url: /medsos-imuska/
+  - title: Donasi dan ZISWAF
+    url: /donasi/
